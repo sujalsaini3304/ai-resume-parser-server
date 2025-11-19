@@ -4,6 +4,14 @@ import OpenAI from "openai";
 import { extractStructuredText } from "./helperFunction.js";
 import multer from "multer";
 
+// const express = require("express");
+// require("dotenv").config({
+//   path:".env"
+// });
+// const OpenAI = require("openai");
+// const { extractStructuredText } = require("./helperFunction.js");
+// const multer = require("multer");
+
 const app = express();
 config({ path: ".env" });
 const PORT = process.env.PORT;
